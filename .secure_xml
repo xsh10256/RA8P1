@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <raConfiguration version="12">
   <generalSettings>
-    <option key="#Board#" value="board.custom"/>
+    <option key="#Board#" value="board.ra8p1_cpkhmi"/>
     <option key="CPU" value="RA8P1"/>
     <option key="Core" value="CPU0"/>
     <option key="#TargetName#" value="R7KA8P1KFLCAC"/>
@@ -10,6 +10,7 @@
     <option key="#RTOS#" value="_none"/>
     <option key="#pinconfiguration#" value="R7KA8P1KFLCAC.pincfg"/>
     <option key="#FSPVersion#" value="6.4.0"/>
+    <option key="#ConfigurationFragments#" value="Renesas##BSP##Board##ra8p1_cpkcor##"/>
     <option key="#SELECTED_TOOLCHAIN#" value="gcc-arm-embedded"/>
     <option key="#ToolchainVersion#" value="13.2.1.arm-13-7"/>
   </generalSettings>
@@ -150,6 +151,16 @@
   </raClockConfiguration>
   <raPinConfiguration>
     <pincfg active="true" name="" symbol="">
+      <configSetting altId="gpt10.gtioc10a.p810" configurationId="gpt10.gtioc10a" isUsedByDriver="true" peripheral="GPT10"/>
+      <configSetting altId="gpt10.gtioc10b.p811" configurationId="gpt10.gtioc10b" isUsedByDriver="true" peripheral="GPT10"/>
+      <configSetting altId="gpt12.gtioc12a.p501" configurationId="gpt12.gtioc12a" isUsedByDriver="true" peripheral="GPT12"/>
+      <configSetting altId="gpt12.gtioc12b.p502" configurationId="gpt12.gtioc12b" isUsedByDriver="true" peripheral="GPT12"/>
+      <configSetting altId="gpt6.gtioc6a.p400" configurationId="gpt6.gtioc6a" isUsedByDriver="true" peripheral="GPT6"/>
+      <configSetting altId="gpt6.gtioc6b.p401" configurationId="gpt6.gtioc6b" isUsedByDriver="true" peripheral="GPT6"/>
+      <configSetting altId="gpt7.gtioc7a.p304" configurationId="gpt7.gtioc7a" isUsedByDriver="true" peripheral="GPT7"/>
+      <configSetting altId="gpt7.gtioc7b.p303" configurationId="gpt7.gtioc7b" isUsedByDriver="true" peripheral="GPT7"/>
+      <configSetting altId="gpt8.gtioc8a.p605" configurationId="gpt8.gtioc8a" isUsedByDriver="true" peripheral="GPT8"/>
+      <configSetting altId="gpt8.gtioc8b.p604" configurationId="gpt8.gtioc8b" isUsedByDriver="true" peripheral="GPT8"/>
       <configSetting altId="jtag_fslash_swd.tck.p211" configurationId="jtag_fslash_swd.tck" peripheral="JTAG/SWD"/>
       <configSetting altId="jtag_fslash_swd.tdi.p208" configurationId="jtag_fslash_swd.tdi" peripheral="JTAG/SWD"/>
       <configSetting altId="jtag_fslash_swd.tdo.p209" configurationId="jtag_fslash_swd.tdo" peripheral="JTAG/SWD"/>
@@ -158,6 +169,16 @@
       <configSetting altId="p209.gpio_mode.gpio_mode_peripheral" configurationId="p209.gpio_mode"/>
       <configSetting altId="p210.gpio_mode.gpio_mode_peripheral" configurationId="p210.gpio_mode"/>
       <configSetting altId="p211.gpio_mode.gpio_mode_peripheral" configurationId="p211.gpio_mode"/>
+      <configSetting altId="p303.gpio_mode.gpio_mode_peripheral" configurationId="p303.gpio_mode"/>
+      <configSetting altId="p304.gpio_mode.gpio_mode_peripheral" configurationId="p304.gpio_mode"/>
+      <configSetting altId="p400.gpio_mode.gpio_mode_peripheral" configurationId="p400.gpio_mode"/>
+      <configSetting altId="p401.gpio_mode.gpio_mode_peripheral" configurationId="p401.gpio_mode"/>
+      <configSetting altId="p501.gpio_mode.gpio_mode_peripheral" configurationId="p501.gpio_mode"/>
+      <configSetting altId="p502.gpio_mode.gpio_mode_peripheral" configurationId="p502.gpio_mode"/>
+      <configSetting altId="p604.gpio_mode.gpio_mode_peripheral" configurationId="p604.gpio_mode"/>
+      <configSetting altId="p605.gpio_mode.gpio_mode_peripheral" configurationId="p605.gpio_mode"/>
+      <configSetting altId="p810.gpio_mode.gpio_mode_peripheral" configurationId="p810.gpio_mode"/>
+      <configSetting altId="p811.gpio_mode.gpio_mode_peripheral" configurationId="p811.gpio_mode"/>
     </pincfg>
   </raPinConfiguration>
 </raConfiguration>

@@ -6,7 +6,14 @@
 /* Common macro for FSP header files. There is also a corresponding FSP_FOOTER macro at the end of this file. */
 FSP_HEADER
 
+#define MIPI_FPC_LCD_BL (BSP_IO_PORT_00_PIN_12)
+#define MIPI_FPC_TP_RST (BSP_IO_PORT_00_PIN_13)
+#define USER_LED (BSP_IO_PORT_01_PIN_10)
+#define FUSB_EN_N (BSP_IO_PORT_06_PIN_15)
+
 extern const ioport_cfg_t g_bsp_pin_cfg; /* R7KA8P1KFLCAC.pincfg */
+
+extern const ioport_cfg_t g_bsp_pin_cfg; /* RA8P1_CPKCOR.pincfg */
 
 void BSP_PinConfigSecurityInit();
 
